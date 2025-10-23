@@ -1,0 +1,49 @@
+# Weather Prediction Agent - Backend Requirements
+# Let pip handle dependency resolution automatically
+
+# Core Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# LangGraph and AI
+langgraph
+langchain
+langchain-openai
+langchain-community
+langchain-google-genai
+openai
+
+# Database - MongoDB
+motor
+pymongo
+beanie
+
+# Vector Store
+chromadb
+sentence-transformers
+
+# Data Processing
+pandas
+numpy
+requests
+aiohttp
+httpx
+
+# Weather APIs
+python-weather
+pyowm
+
+# Machine Learning
+scikit-learn
+scipy
+
+# Utilities
+python-dotenv
+
+# Development Tools
+pytest
+black
+flake8
+mypy
